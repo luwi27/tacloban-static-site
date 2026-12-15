@@ -1,0 +1,104 @@
+/*
+Theme Name: Tacloban Government Child Theme
+Template: gwt-wordpress-gwt-wordpress-26.0.0
+Version: 1.0
+Description: GWTD-inspired Tacloban City Government Website
+*/
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+.tacloban-container {
+    max-width: 1190px;
+    margin: auto;
+    padding: 0 15px;
+    box-sizing: border-box;
+}
+
+/* GOVERNMENT TOP BAR */
+.tacloban-topbar {
+    background: #222222;
+    color: white;
+    min-height: 45px;
+}
+
+.tacloban-topbar-content {
+    max-width: 1190px;
+    margin: auto;
+    padding: 8px 15px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.tacloban-topbar a {
+    color: white;
+    text-decoration: none;
+    font-size: 13px;
+    margin-right: 15px;
+}
+
+.tacloban-topbar a:hover {
+    text-decoration: underline;
+}
+
+.tacloban-search input {
+    padding: 5px;
+    width: 168px;
+}
+
+/* MASTHEAD */
+.tacloban-masthead {
+    background: white;
+    padding: 20px 0;
+    border-bottom: 4px solid #0756a5;
+}
+
+.tacloban-masthead-content {
+    max-width: 1190px;
+    margin: auto;
+    padding: 0 15px;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.tacloban-logo {
+    width: 95px;
+    height: 95px;
+    object-fit: contain;
+}
+
+.tacloban-title {
+    color: #222;
+}
+
+.tacloban-title h2 {
+    font-size: 25px;
+    margin: 5px 0;
+}
+
+.tacloban-title p {
+    margin: 3px 0;
+    font-size: 14px;
+}
+
+/* MOBILE */
+@media(max-width: 600px) {
+    .tacloban-topbar-content {
+        justify-content: center;
+    }
+
+    .tacloban-masthead-content {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .tacloban-title h2 {
+        font-size: 20px;
+    }
+}
